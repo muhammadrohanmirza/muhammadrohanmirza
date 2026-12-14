@@ -74,6 +74,6 @@ I am **Muhammad Rohan Mirza**, a **Full Stack Developer**, **AI Engineer**, and 
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="Muhammad Rohan Mirza GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="Muhammad Rohan Mirza GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=muhammadrohanmirza&show_icons=true&theme=tokyonight&hide_border=true" alt="Muhammad Rohan Mirza GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=muhammadrohanmirza&theme=tokyonight&hide_border=true" alt="Muhammad Rohan Mirza GitHub Streak" />
 </p>

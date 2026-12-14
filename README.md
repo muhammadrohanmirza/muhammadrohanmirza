@@ -72,13 +72,13 @@ I am **Muhammad Rohan Mirza**, a **Full Stack Developer**, **AI Engineer**, and 
 
 ### 📌 Featured Live Projects by Muhammad Rohan Mirza
 
-- **[LearnSphere AI](https://github.com/muhammadrohanmirza)** (`Next.js` • `TypeScript` • `Python` • `Prisma` • `Neon PostgreSQL` • `Gemini API`)[cite: 3]
+- **[LearnSphere AI](https://github.com/muhammadrohanmirza/learnsphere-ai.git)** (`Next.js` • `TypeScript` • `Python` • `Prisma` • `Neon PostgreSQL` • `Gemini API`)[cite: 3]
   *AI-powered learning platform that generates structured study notes, 30+ MCQ quizzes, flashcards, and personalized study assistance from topics and uploaded PDFs[cite: 3].*
-- **[CampusCoin](https://github.com/muhammadrohanmirza)** (`Next.js` • `TypeScript` • `PostgreSQL` • `Prisma` • `NextAuth.js` • `Google Gemini`)[cite: 3]
+- **[CampusCoin](https://github.com/muhammadrohanmirza/CampusCoin-End-to-End-Web-Solutions_SRS.git)** (`Next.js` • `TypeScript` • `PostgreSQL` • `Prisma` • `NextAuth.js` • `Google Gemini`)[cite: 3]
   *AI-powered student finance management platform featuring smart transaction categorization, budgeting, financial insights, and separate student and admin dashboards[cite: 3].*
-- **[AI Humanoid Robotic Book](https://github.com/muhammadrohanmirza)** (`Docusaurus` • `React` • `TypeScript` • `Python` • `FastAPI` • `Qdrant`)[cite: 3]
+- **[AI Humanoid Robotic Book](https://github.com/muhammadrohanmirza/Physical-Humanoid-Robotic-Book.git)** (`Docusaurus` • `React` • `TypeScript` • `Python` • `FastAPI` • `Qdrant`)[cite: 3]
   *Interactive educational textbook on Physical AI and humanoid robotics featuring six technical chapters and an integrated RAG-powered chatbot[cite: 3].*
-- **[Tic-Tac-Toe Online](https://github.com/muhammadrohanmirza)** (`Next.js` • `TypeScript` • `Socket.IO` • `Prisma` • `NextAuth.js` • `Neon PostgreSQL`)[cite: 3]
+- **[Tic-Tac-Toe Online](https://github.com/muhammadrohanmirza/Advanced-Tic-Tac-Toe-online-game.git)** (`Next.js` • `TypeScript` • `Socket.IO` • `Prisma` • `NextAuth.js` • `Neon PostgreSQL`)[cite: 3]
   *Real-time multiplayer gaming platform with private/public rooms, AI opponents, live chat, leaderboards, and instant rematch functionality[cite: 3].*
 
 ---

@@ -65,11 +65,9 @@ I am **Muhammad Rohan Mirza**, a **Full Stack Developer**, **AI Engineer**, and 
 
 ### 📌 Featured Projects by Muhammad Rohan Mirza
 
-- **[Rohan AI Assistant](https://github.com/YOUR_GITHUB_USERNAME)** – *An inbound AI personal assistant built with Python, FastAPI, Google Gemini API, Neon PostgreSQL, Twilio, and WhatsApp Cloud API to automate missed calls, voice responses, and call transcript summaries.*
-- **[Apex Learning Solutions Portal](https://github.com/YOUR_GITHUB_USERNAME)** – *Web platform and course management presence for Apex Learning Solutions, offering training in AI Engineering and Full Stack Development.*
+- **[Rohan AI Assistant](https://github.com/muhammadrohanmirza)** – *An inbound AI personal assistant built with Python, FastAPI, Google Gemini API, Neon PostgreSQL, Twilio, and WhatsApp Cloud API to automate missed calls, voice responses, and call transcript summaries.*
+- **[Apex Learning Solutions Portal](https://github.com/muhammadrohanmirza)** – *Web platform and course management presence for Apex Learning Solutions, offering training in AI Engineering and Full Stack Development.*
 - **[Personal Developer Portfolio](https://muhammadrohanmirza.vercel.app/)** – *Modern, responsive portfolio showcasing software engineering projects, technical skills, and contact channels.*
-
-*(Note: Replace `YOUR_GITHUB_USERNAME` above with your exact GitHub repository links.)*
 
 ---
 

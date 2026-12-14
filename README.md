@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muhammad Rohan Mirza</h1>
-<h3 align="center">Full Stack Developer, AI Engineer & Tech Educator from Karachi, Pakistan 🇵🇰</h3>
+<h3 align="center">Full Stack Developer, AI Engineer & Agentic AI Specialist from Karachi, Pakistan 🇵🇰</h3>
 
 <p align="center">
   <a href="https://muhammadrohanmirza.vercel.app/" target="_blank">
@@ -22,19 +22,19 @@
 ---
 
 ### 👨‍💻 About Muhammad Rohan Mirza
-I am **Muhammad Rohan Mirza**, a **Full Stack Developer**, **AI Engineer**, and Founder of **Apex Learning Solutions** based in **Karachi, Pakistan**. I specialize in architecting scalable web applications, autonomous AI agents, and voice-enabled automation systems.
+I am **Muhammad Rohan Mirza**, a **Full Stack Developer**, **AI Engineer**, and **Agentic AI Specialist** based in **Karachi, Pakistan**. I specialize in building scalable web applications, RAG-based knowledge systems, and autonomous AI automation workflows[cite: 3].
 
-- 🚀 **What I Build:** Production-grade full-stack applications using **Next.js, TypeScript, Python, and FastAPI**, integrated with modern LLMs (**Google Gemini API**).
-- 🤖 **Current Focus:** **Agentic AI Workflows**, **Model Context Protocol (MCP)**, real-time voice assistants, and spec-driven software engineering.
-- 🎓 **Tech Education:** Founder & Lead Instructor at **Apex Learning Solutions**, mentoring students in AI Engineering, Full Stack Web Development, and core computer science.
-- 🌐 **Official Portfolio:** [muhammadrohanmirza.vercel.app](https://muhammadrohanmirza.vercel.app/)
-- 📫 **Direct Contact:** [m.rohanmirza2007@gmail.com](mailto:m.rohanmirza2007@gmail.com)
+- 🚀 **Experience:** Worked as a **Web Development Intern at AetherSoft Innovations** and an **AI Automation Engineer & Full Stack Developer** building production Next.js, TypeScript, and LLM-integrated pipelines[cite: 3].
+- 🤖 **Core Focus:** **Generative AI**, **Agentic AI Systems**, **RAG Applications (Qdrant & FastAPI)**, and **Model Context Protocol (MCP)**[cite: 3].
+- 🎓 **Education & Training:** Pursuing **Software Engineering at Aptech Learning**, **Agentic AI at GIAIC (Governor House Sindh)**, and **Mobile App Development (Flutter) at Bano Qabil**[cite: 3, 4].
+- 🌐 **Official Portfolio:** [muhammadrohanmirza.vercel.app](https://muhammadrohanmirza.vercel.app/)[cite: 3]
+- 📫 **Direct Contact:** [m.rohanmirza2007@gmail.com](mailto:m.rohanmirza2007@gmail.com)[cite: 3]
 
 ---
 
 ### 🛠️ Tech Stack & Engineering Tools
 
-**Frontend & Cross-Platform**
+**Frontend & Mobile**
 <p>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
@@ -42,32 +42,44 @@ I am **Muhammad Rohan Mirza**, a **Full Stack Developer**, **AI Engineer**, and 
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
 </p>
 
-**Backend, AI & Agents**
+**Backend, AI & RAG**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Google_Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini API" />
-  <img src="https://img.shields.io/badge/AI_Agents_&_MCP-111827?style=for-the-badge&logo=openai&logoColor=white" alt="AI Agents and MCP" />
+  <img src="https://img.shields.io/badge/OpenAI_&_Anthropic-111827?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI and Anthropic API" />
+  <img src="https://img.shields.io/badge/Qdrant_Vector_DB-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
 </p>
 
-**Databases & Cloud**
+**Databases, Auth & Cloud**
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL_(Neon)-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
 ---
 
-### 📌 Featured Projects by Muhammad Rohan Mirza
+### 📌 Featured Live Projects by Muhammad Rohan Mirza
 
-- **[Rohan AI Assistant](https://github.com/muhammadrohanmirza)** – *An inbound AI personal assistant built with Python, FastAPI, Google Gemini API, Neon PostgreSQL, Twilio, and WhatsApp Cloud API to automate missed calls, voice responses, and call transcript summaries.*
-- **[Apex Learning Solutions Portal](https://github.com/muhammadrohanmirza)** – *Web platform and course management presence for Apex Learning Solutions, offering training in AI Engineering and Full Stack Development.*
-- **[Personal Developer Portfolio](https://muhammadrohanmirza.vercel.app/)** – *Modern, responsive portfolio showcasing software engineering projects, technical skills, and contact channels.*
+- **[LearnSphere AI](https://github.com/muhammadrohanmirza)** (`Next.js` • `TypeScript` • `Python` • `Prisma` • `Neon PostgreSQL` • `Gemini API`)[cite: 3]
+  *AI-powered learning platform that generates structured study notes, 30+ MCQ quizzes, flashcards, and personalized study assistance from topics and uploaded PDFs[cite: 3].*
+- **[CampusCoin](https://github.com/muhammadrohanmirza)** (`Next.js` • `TypeScript` • `PostgreSQL` • `Prisma` • `NextAuth.js` • `Google Gemini`)[cite: 3]
+  *AI-powered student finance management platform featuring smart transaction categorization, budgeting, financial insights, and separate student and admin dashboards[cite: 3].*
+- **[AI Humanoid Robotic Book](https://github.com/muhammadrohanmirza)** (`Docusaurus` • `React` • `TypeScript` • `Python` • `FastAPI` • `Qdrant`)[cite: 3]
+  *Interactive educational textbook on Physical AI and humanoid robotics featuring six technical chapters and an integrated RAG-powered chatbot[cite: 3].*
+- **[Tic-Tac-Toe Online](https://github.com/muhammadrohanmirza)** (`Next.js` • `TypeScript` • `Socket.IO` • `Prisma` • `NextAuth.js` • `Neon PostgreSQL`)[cite: 3]
+  *Real-time multiplayer gaming platform with private/public rooms, AI opponents, live chat, leaderboards, and instant rematch functionality[cite: 3].*
 
 ---
 
